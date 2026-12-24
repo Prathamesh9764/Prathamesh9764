@@ -103,13 +103,3 @@
     alt="Last 26 weeks of contributions, streak and yearly activity" />
 </picture>
 
-<!-- ================= FOOTER ================= -->
-
-<p align="center">
-  <sub>
-    Project Map · Drawn from my public repositories · Made with
-    <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=prathamesh9764">
-      GitSkins
-    </a>
-  </sub>
-</p>
