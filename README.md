@@ -1,7 +1,5 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Prathamesh Vijaywar</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
 <!-- ================= ABOUT ME ================= -->
 
 <picture>
@@ -12,6 +10,10 @@
     width="100%"
     alt="About Prathamesh Vijaywar" />
 </picture>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+
 
 <!-- ================= PROJECT MAP ================= -->
 
@@ -45,56 +47,6 @@
   <a href="https://github.com/prathamesh9764">
     <img src="https://img.shields.io/badge/GitHub-Prathamesh9764-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-
-
-<!-- ================= PROJECTS ================= -->
-
-<h3>Up close</h3>
-
-<p align="center">
-
-<a href="https://github.com/Prathamesh9764/Yoga_posture_detection_and_correction-using-yolov8">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=0&r=Yoga_posture_detection_and_correction-using-yolov8&mode=dark&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=0&r=Yoga_posture_detection_and_correction-using-yolov8&mode=light&v=2026-11-11"
-      width="49%"
-      alt="Yoga Posture Detection and Correction" />
-  </picture>
-</a>
-
-<a href="https://github.com/Prathamesh9764/PrathHub">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=1&r=PrathHub&mode=dark&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=1&r=PrathHub&mode=light&v=2026-11-11"
-      width="49%"
-      alt="PrathHub" />
-  </picture>
-</a>
-
-<a href="https://github.com/Prathamesh9764/FastPlateOCR-Training-Pipeline">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=2&r=FastPlateOCR-Training-Pipeline&mode=dark&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=2&r=FastPlateOCR-Training-Pipeline&mode=light&v=2026-11-11"
-      width="49%"
-      alt="FastPlateOCR Training Pipeline" />
-  </picture>
-</a>
-
-<a href="https://my-portfolio-jet-eight-44.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=3&r=my_portfolio&mode=dark&v=2026-11-11" />
-    <img src="https://www.gitskins.com/api/section/map-card?username=prathamesh9764&i=3&r=my_portfolio&mode=light&v=2026-11-11"
-      width="49%"
-      alt="My Portfolio" />
-  </picture>
-</a>
-
 </p>
 
 
