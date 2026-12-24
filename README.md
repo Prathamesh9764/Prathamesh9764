@@ -1,4 +1,4 @@
-```html
+```md
 <!-- ================= PROJECT MAP ================= -->
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=prathamesh9764">
@@ -35,7 +35,7 @@
 
 <!-- ================= PROJECTS ================= -->
 
-<h3>Up Close</h3>
+### Up Close
 
 <p align="center">
 
