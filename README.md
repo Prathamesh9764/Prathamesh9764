@@ -1,3 +1,6 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Prathamesh Vijaywar</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <!-- ================= PROJECT MAP ================= -->
 
@@ -103,13 +106,3 @@
     alt="Last 26 weeks of contributions, streak and yearly activity" />
 </picture>
 
-<!-- ================= FOOTER ================= -->
-
-<p align="center">
-  <sub>
-    Project Map · Drawn from my public repositories · Made with
-    <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=footer&utm_content=prathamesh9764">
-      GitSkins
-    </a>
-  </sub>
-</p>
