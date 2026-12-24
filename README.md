@@ -26,16 +26,6 @@
 
 </a>
 
-<!-- ================= MAP LEGEND ================= -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://www.gitskins.com/api/section/map-legend?username=prathamesh9764&mode=dark&v=2026-11-11" />
-
-  <img src="https://www.gitskins.com/api/section/map-legend?username=prathamesh9764&mode=light&v=2026-11-11"
-    width="100%"
-    alt="Languages on the map" />
-</picture>
 
 <!-- ================= GITHUB PROFILE ================= -->
 
