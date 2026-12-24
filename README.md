@@ -2,6 +2,17 @@
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
+<!-- ================= ABOUT ME ================= -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://www.gitskins.com/api/section/atlas-about?username=prathamesh9764&mode=dark&v=2026-11-11" />
+
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=prathamesh9764&mode=light&v=2026-11-11"
+    width="100%"
+    alt="About Prathamesh Vijaywar" />
+</picture>
+
 <!-- ================= PROJECT MAP ================= -->
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=prathamesh9764">
@@ -36,16 +47,7 @@
   </a>
 </p>
 
-<!-- ================= ABOUT ME ================= -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://www.gitskins.com/api/section/atlas-about?username=prathamesh9764&mode=dark&v=2026-11-11" />
-
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=prathamesh9764&mode=light&v=2026-11-11"
-    width="100%"
-    alt="About Prathamesh Vijaywar" />
-</picture>
 
 <!-- ================= PROJECTS ================= -->
 
@@ -95,14 +97,4 @@
 
 </p>
 
-<!-- ================= CONTRIBUTION ACTIVITY ================= -->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://www.gitskins.com/api/section/atlas-log?username=prathamesh9764&mode=dark&v=2026-11-11" />
-
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=prathamesh9764&mode=light&v=2026-11-11"
-    width="100%"
-    alt="Last 26 weeks of contributions, streak and yearly activity" />
-</picture>
 
